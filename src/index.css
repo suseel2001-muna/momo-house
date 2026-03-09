@@ -1,0 +1,10 @@
+@import "tailwindcss";
+@font-face {
+    font-family: Allura;
+    src: url(../src/assets/fonts/Allura-Regular.ttf);
+}
+
+@theme{
+
+    --font-Allura:Allura, "sans-serif";
+}
